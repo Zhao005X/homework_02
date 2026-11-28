@@ -44,8 +44,8 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-		volatile uint16_t adc  =0;
-		volatile double V=0;
+ uint16_t adc  =0;
+ double V=0;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
