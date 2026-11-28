@@ -90,17 +90,17 @@ int main(void)
   MX_GPIO_Init();
   MX_ADC1_Init();
   /* USER CODE BEGIN 2 */
-	HAL_ADCEx_Calibration_Start (&hadc1 );
+  HAL_ADCEx_Calibration_Start(&hadc1);//ADC1校准
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-		HAL_ADC_Start (&hadc1 );
-		HAL_ADC_PollForConversion(&hadc1 ,10);
-		adc  =HAL_ADC_GetValue (&hadc1 );
-		V=adc *3.3/4095;
+	  HAL_ADC_Start(&hadc1);//启动ADC1
+	  HAL_ADC_PollForConversion(&hadc1, 10);//等待ADC1转换完成
+	  adc = HAL_ADC_GetValue(&hadc1);//获取ADC1转换值
+	  V = adc * 3.3 / 4095;//计算电压值
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
